@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.env
+sdr_cache.db*
+*.csv
+*.xlsx
+*.xls
+.venv/
+venv/
